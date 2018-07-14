@@ -14,9 +14,9 @@
 
 3. tomcat运行
 
-```
-chmod 755 bin/*.sh
- ./bin/startup.sh
+```bash
+$ chmod 755 bin/*.sh
+$ ./bin/startup.sh
 ```
 
 接着输入 http://localhost:8080/cat/ 可以看到cat 界面
